@@ -1,5 +1,7 @@
 ---
 date: <% tp.date.now("YYYY-MM-DD")%>T<%tp.date.now("HH:mm") %>
+project:
+worktime: 0
 tags:
   - Daily
 cssclasses:

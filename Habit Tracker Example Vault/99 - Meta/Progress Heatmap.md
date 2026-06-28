@@ -11,13 +11,13 @@ views:
     name: All Tasks Heatmap
     filters:
       and:
-        - file.inFolder("06 - Daily")
-        - file.hasTag("Task")
+        - worktime > 0
+        - "!project.isEmpty()"
     order:
       - file.name
     imageProperty: note.Image
     dateProperty: file.name
-    trackProperty: note.tags
+    trackProperty: worktime
     showDayLabels: true
     showYearLabels: false
     showLegend: false
@@ -27,6 +27,8 @@ views:
     viewMode: week-grid
     customColors: "#050512, #7D6FBB"
     trackType: number
+    minValue: 0
+    maxValue: 10
 
 ```
 ### Writing
@@ -36,13 +38,13 @@ views:
     name: Writing Heatmap
     filters:
       and:
-        - file.inFolder("06 - Daily")
-        - file.hasTag("Task/Writing")
+        - project.contains(link("WritingHabit"))
+        - worktime > 0
     order:
       - file.name
     imageProperty: note.Image
     dateProperty: file.name
-    trackProperty: note.tags
+    trackProperty: worktime
     showDayLabels: true
     showYearLabels: false
     showLegend: false
@@ -52,6 +54,8 @@ views:
     viewMode: week-grid
     customColors: "#050512, #e22c3c"
     trackType: number
+    minValue: 0
+    maxValue: 10
 
 ```
 ### Passion Project
@@ -61,13 +65,13 @@ views:
     name: Passion Project Heatmap
     filters:
       and:
-        - file.inFolder("06 - Daily")
-        - file.hasTag("Task/PassionProject")
+        - project.contains(link("PassionProject"))
+        - worktime > 0
     order:
       - file.name
     imageProperty: note.Image
     dateProperty: file.name
-    trackProperty: note.tags
+    trackProperty: worktime
     showDayLabels: true
     showYearLabels: false
     showLegend: false
@@ -77,5 +81,7 @@ views:
     viewMode: week-grid
     customColors: "#050512, #52eea3"
     trackType: number
+    minValue: 0
+    maxValue: 10
 
 ```

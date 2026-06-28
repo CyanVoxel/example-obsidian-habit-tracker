@@ -1,0 +1,248 @@
+{
+  "main": {
+    "id": "5324373015726ba8",
+    "type": "split",
+    "children": [
+      {
+        "id": "4509724f8bf84da7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e7a7b303c61786dc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "83d8ba1b8ab14e0b",
+    "type": "split",
+    "children": [
+      {
+        "id": "3842e6a231f162a4",
+        "type": "tabs",
+        "dimension": 67.97752808988764,
+        "children": [
+          {
+            "id": "5d71a99fdf3b0f60",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "39f3f71133d6b3ab",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "[\"cssclasses\"]",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "14f4d76cdc391b23",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      },
+      {
+        "id": "2ee0472f9f5093ec",
+        "type": "tabs",
+        "dimension": 32.02247191011236,
+        "children": [
+          {
+            "id": "5d21dde52cc37cf0",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "8b62c2584dae1aff",
+    "type": "split",
+    "children": [
+      {
+        "id": "5ffd839eab504fb9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f84958c62419a1c6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "00 - Maps of Content/Dashboard.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Dashboard"
+            }
+          },
+          {
+            "id": "62dc70c239959d89",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "99 - Meta/Progress Heatmap.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Progress Heatmap"
+            }
+          },
+          {
+            "id": "f37e3fa20989e899",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "c91898801017e928",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "00 - Maps of Content/Dashboard.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Dashboard"
+            }
+          },
+          {
+            "id": "1f6fe1659987764c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "4d745f8853992350",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "README.md"
+              },
+              "icon": "lucide-info",
+              "title": "File properties for README"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 437.5,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "homepage:Open homepage": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian42-brat:BRAT": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "e7a7b303c61786dc",
+  "lastOpenFiles": [
+    "Habit Tracker Example Vault/99 - Meta/Progress Heatmap.md",
+    "README.md",
+    "Habit Tracker Example Vault/99 - Meta/00 - Templates/(TEMPLATE) Daily Check-in.md",
+    "Habit Tracker Example Vault/99 - Meta/00 - Templates/(TEMPLATE) Daily.md",
+    "Habit Tracker Example Vault/99 - Meta/00 - Templates/(INS) end task.md",
+    "Habit Tracker Example Vault/99 - Meta/00 - Templates/(INS) start task.md",
+    "Habit Tracker Example Vault/06 - Daily/20260218.md",
+    "Habit Tracker Example Vault/06 - Daily/20260216.md",
+    "Habit Tracker Example Vault/06 - Daily/20260211.md",
+    "Habit Tracker Example Vault/06 - Daily/20260215.md",
+    "Habit Tracker Example Vault/00 - Maps of Content/Dashboard.md",
+    "00 - Maps of Content/Dashboard.md",
+    "99 - Meta/Progress Heatmap.md",
+    "00 - Maps of Content/Projects.md",
+    "Untitled.base",
+    "06 - Daily/20260215.md",
+    "06 - Daily/20260211.md",
+    "06 - Daily/20260216.md",
+    "2026-02-16.md",
+    "99 - Meta/00 - Templates/(TEMPLATE) Daily Check-in.md",
+    "99 - Meta/00 - Templates/(TEMPLATE) Daily.md",
+    "99 - Meta/00 - Templates",
+    "06 - Daily",
+    "99 - Meta",
+    "00 - Maps of Content"
+  ]
+}
